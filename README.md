@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Bootstoob
 
-<!--
-**bootstoob/bootstoob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenido a mi perfil de GitHub. Aquí puedes ver algunos de mis proyectos destacados y sus sitios web publicados con GitHub Pages:
 
-Here are some ideas to get you started:
+## Mis sitios GitHub Pages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Boot5toob Games](https://bootstoob.github.io/boot5toob-games/)  
+  Proyecto de juegos hecho con HTML5 y CSS, desplegado con GitHub Pages.
+
+- [Otro Proyecto](https://bootstoob.github.io/otro-proyecto/)  
+  Descripción breve del otro proyecto y lo que hace.
+
+¡Gracias por visitar!
+
